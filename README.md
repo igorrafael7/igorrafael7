@@ -1,6 +1,6 @@
 # Olá, sou o Igor Rafael 👋
 
-Estudo Ciência da Computação no Centro Universitário Padre Anchieta e sou estagiário de desenvolvimento no Grupo IV2. Uso **JavaScript e ServiceNow** para configurar formulários e automatizar processos.
+Estudo Ciência da Computação no Centro Universitário Padre Anchieta. No estágio de desenvolvimento no Grupo IV2, usei **JavaScript e ServiceNow** para configurar formulários e automatizar processos.
 
 Gosto de acompanhar o caminho dos dados, do clique na interface até a resposta da API. No meu projeto de gestão de produtos, por exemplo, dá para conferir o JSON antes de salvar e analisar a resposta do servidor na própria tela.
 
@@ -20,4 +20,4 @@ Gosto de acompanhar o caminho dos dados, do clique na interface até a resposta 
 
 Em laboratório, uso máquinas virtuais Linux e o Nmap para identificar serviços de rede. Já analisei a exposição de serviços SSH e HTTP e documentei recomendações de proteção.
 
-[Ver o código do meu portfólio](https://github.com/igorrafael7/igorrafael7.github.io)
+[LinkedIn](https://www.linkedin.com/in/igor-rafael-marques-da-silva-bb690b231/) · [Ver o código do meu portfólio](https://github.com/igorrafael7/igorrafael7.github.io)
